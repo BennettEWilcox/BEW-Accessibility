@@ -1,0 +1,65 @@
+BEW Accessibility 0.1.0-alpha
+Accessible lab installation and emergency guide
+
+Read this before any future authorized Windows test. This development
+candidate has passed build tests only at the revision in QUALIFICATION.md. Keep a working screen
+reader, Fusion installation and independent recovery operator available.
+
+Recovery first
+
+The NVDA key means either Insert key or Caps Lock on a fresh installation.
+Press NVDA+Shift+W to stop BEW magnification. NVDA+S cycles speech modes.
+Press NVDA+Control+Shift+F12 to turn off the optional shortcut guard.
+With the guard enabled, release and repeat the same protected shortcut
+within three seconds to pass it to Windows. Windows+Escape remains free.
+Try Windows+Control+Enter for Narrator or Windows+Plus for Magnifier.
+At sign-in use the Accessibility menu. If BEW fails, restore working
+accessibility before attempting any further change. Do not run both
+magnifiers simultaneously. NVDA+Q opens the exit dialog.
+
+Installation in a disposable Windows lab
+
+1. Confirm the reviewed build, source commit, checksum and backup. Start
+   from a standard account. Do not bypass a Windows protection prompt.
+   An unsigned development build cannot establish trusted UIAccess.
+2. Open the approved launcher. Tab to View License. Only if you agree,
+   select the agreement checkbox. Choose Install BEW Accessibility on this
+   computer. Portable copies cannot qualify for automatic sign-in startup.
+3. Check Use BEW Accessibility during sign-in and Start BEW Accessibility
+   after I sign in. A new ordinary installation selects both. Use Space
+   to change either. The desktop icon has no Ctrl+Alt+N shortcut.
+4. Confirm the independent destination. Stop if it points to an existing
+   NVDA or Fusion folder. Follow authorized Windows prompts only. Check
+   General settings with NVDA+Control+G after setup. A deployment launched
+   as an administrator cannot safely select the intended user's account.
+5. Before restarting confirm your independent recovery route. Test a cold
+   boot and a restart. Require usable speech before entering any secrets.
+   Never copy a personal configuration or add-ons to the sign-in screen.
+
+Keyboard and zoom
+
+Use NVDA+Control+K to choose layout or turn off BEW compatibility.
+Desktop uses NVDA with Up or Down for zoom, Enter for 1x and restore,
+C for inversion, and Control+U for Magnifier settings.
+On laptop add Alt to each of those combinations.
+Desktop alternatives are NVDA+L for the current line, NVDA+A for Say All,
+NVDA+Control+Shift+C for clipboard reading, and NVDA+Control+Shift+U
+for Audio settings. Laptop pan uses NVDA+Control+Alt+Up or Down.
+NVDA+Shift+I cycles filters. NVDA+Shift+L is the temporary overview.
+NVDA+Control+W opens Magnifier settings even with compatibility off.
+The new base begins at 2x with mouse follow. Wheel zoom is experimental
+and off. If enabled, hold Caps Lock and scroll vertically. Release and
+press again after two seconds. Caps Lock outside the NVDA modifier set
+can change capitalization. Check typing state before entering passwords.
+
+Settings and removal
+
+NVDA+M toggles mouse speech. NVDA+Control+M selects word, character,
+line or paragraph. NVDA+Control+C saves settings. NVDA+Control+R once
+restores saved settings. Three rapid presses request a factory reset
+which can discard settings. Back up first. Restore the BEW preset from
+a clean test template only. Windows startup settings are independent.
+Before removal clear per-user startup from each enrolled account and
+disable sign-in startup through General settings. Close BEW. Use Windows
+Installed apps to remove only BEW Accessibility. Verify native shortcuts,
+Fusion, standard NVDA, system startup and rollback after restart.

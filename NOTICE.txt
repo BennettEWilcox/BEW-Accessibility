@@ -1,0 +1,22 @@
+BEW Accessibility 0.1.0-alpha
+Independent development candidate. December 14, 2026.
+
+Based on NVDA by NV Access Limited and the NVDA contributors.
+Upstream https://github.com/nvaccess/nvda
+Revision fb1d37fb019a66e77ce9a6e86cb9b62c7793967f
+
+BEW Accessibility contributors modified installation identity, startup,
+accessibility defaults, input handling, magnifier commands, settings,
+build automation and tests on December 13 and 14, 2026.
+Original copyright and other notices remain in their respective files.
+Neither NV Access nor Freedom Scientific publishes or endorses this build.
+Referenced marks belong to their respective owners.
+
+Refer to copying.txt for the GNU General Public License version 2 or later,
+the NVDA special permissions, warranty disclaimer and third-party notices.
+Retain this notice with the source. This unsigned candidate is for lab
+qualification only. No public binary distribution has been authorized.
+
+Changes on 2026-12-15 include provisional identity, original icon geometry,
+packaging and independent documentation. Original BEW artwork and source
+are provided under GPL-2.0-or-later with upstream permissions in copying.txt.

@@ -1,0 +1,99 @@
+M	.github/CODEOWNERS
+M	.github/CONTRIBUTING.md
+D	.github/FUNDING.yml
+A	.github/ISSUE_TEMPLATE/bug_report.md
+A	.github/ISSUE_TEMPLATE/feature_request.md
+M	.github/PULL_REQUEST_TEMPLATE.md
+M	.gitignore
+M	CODE_OF_CONDUCT.md
+A	README.upstream.md
+A	bew/BEW-Guide.txt
+A	bew/BEW.ini
+A	bew/BUILDING.md
+A	bew/DEPENDENCIES.txt
+A	bew/NOTICE.txt
+A	bew/QUALIFICATION.md
+A	bew/RELEASE.md
+A	bew/SOURCE_ALPHA.md
+A	bew/archiveSource.py
+A	bew/artwork.py
+A	bew/bew-windows.yml.disabled
+A	bew/gestures.example.ini
+A	bew/test_brand.py
+A	bew/test_portable.py
+A	bew/test_s01a2.py
+A	bew/upstream-community/CODEOWNERS
+A	bew/upstream-community/CODE_OF_CONDUCT.md
+A	bew/upstream-community/CONTRIBUTING.md
+R100	.github/ISSUE_TEMPLATE/01-bug_report.yaml	bew/upstream-community/ISSUE_TEMPLATE/01-bug_report.yaml
+R100	.github/ISSUE_TEMPLATE/02-feature_request.yaml	bew/upstream-community/ISSUE_TEMPLATE/02-feature_request.yaml
+R100	.github/ISSUE_TEMPLATE/03-special_case_issue.yaml	bew/upstream-community/ISSUE_TEMPLATE/03-special_case_issue.yaml
+R100	.github/ISSUE_TEMPLATE/04-developer_facing_changes.yaml	bew/upstream-community/ISSUE_TEMPLATE/04-developer_facing_changes.yaml
+R100	.github/ISSUE_TEMPLATE/05-addon_integration_request.yaml	bew/upstream-community/ISSUE_TEMPLATE/05-addon_integration_request.yaml
+R100	.github/ISSUE_TEMPLATE/06-adr_major_project.yaml	bew/upstream-community/ISSUE_TEMPLATE/06-adr_major_project.yaml
+R100	.github/ISSUE_TEMPLATE/11-bug_report.md	bew/upstream-community/ISSUE_TEMPLATE/11-bug_report.md
+R100	.github/ISSUE_TEMPLATE/12-feature_request.md	bew/upstream-community/ISSUE_TEMPLATE/12-feature_request.md
+R100	.github/ISSUE_TEMPLATE/13-special_case_issue.md	bew/upstream-community/ISSUE_TEMPLATE/13-special_case_issue.md
+R100	.github/ISSUE_TEMPLATE/14-developer_facing_changes.md	bew/upstream-community/ISSUE_TEMPLATE/14-developer_facing_changes.md
+R100	.github/ISSUE_TEMPLATE/15-addon_integration_request.md	bew/upstream-community/ISSUE_TEMPLATE/15-addon_integration_request.md
+R100	.github/ISSUE_TEMPLATE/16-adr_major_project.md	bew/upstream-community/ISSUE_TEMPLATE/16-adr_major_project.md
+A	bew/upstream-community/ISSUE_TEMPLATE/config.yml
+A	bew/upstream-community/PULL_REQUEST_TEMPLATE.md
+R100	.github/PULL_REQUEST_TEMPLATE/revert.md	bew/upstream-community/PULL_REQUEST_TEMPLATE/revert.md
+A	bew/upstream-community/README.md
+R100	.github/VULNERABILITY_REPORT.yml	bew/upstream-community/VULNERABILITY_REPORT.yml
+A	bew/upstream-community/security.md
+R100	.github/workflows/add-new-language.yml	bew/upstream-workflows/add-new-language.yml
+R100	.github/workflows/assign-milestone-on-close.yml	bew/upstream-workflows/assign-milestone-on-close.yml
+R100	.github/workflows/autofix.yml	bew/upstream-workflows/autofix.yml
+R100	.github/workflows/clearCaches.yml	bew/upstream-workflows/clearCaches.yml
+R100	.github/workflows/codeql.yml	bew/upstream-workflows/codeql.yml
+R100	.github/workflows/fetch-crowdin-translations.yml	bew/upstream-workflows/fetch-crowdin-translations.yml
+R100	.github/workflows/monitor-localisation-file-changes.yml	bew/upstream-workflows/monitor-localisation-file-changes.yml
+R100	.github/workflows/prekAutoUpdate.yml	bew/upstream-workflows/prekAutoUpdate.yml
+R100	.github/workflows/regenerate_english_userDocs_translation_source.yml	bew/upstream-workflows/regenerate_english_userDocs_translation_source.yml
+R100	.github/workflows/testAndPublish.yml	bew/upstream-workflows/testAndPublish.yml
+M	launcher/nvdaLauncher.nsi
+M	readme.md
+M	runtime-builders/synthDriverHost32/setup-runtime.py
+M	sconstruct
+M	security.md
+M	source/NVDAState.py
+M	source/_magnifier/commands.py
+M	source/_magnifier/fullscreenMagnifier.py
+M	source/_remoteClient/client.py
+M	source/_remoteClient/secureDesktop.py
+M	source/appModuleHandler.py
+M	source/argsParsing.py
+A	source/bewDefaults.py
+A	source/bewInput.py
+A	source/bewWheel.py
+M	source/buildVersion.py
+M	source/config/__init__.py
+M	source/config/configSpec.py
+M	source/config/registry.py
+M	source/core.py
+M	source/globalCommands.py
+M	source/gui/__init__.py
+M	source/gui/exit.py
+M	source/gui/installerGui.py
+M	source/gui/logViewer.py
+M	source/gui/settingsDialogs.py
+M	source/gui/startupDialogs.py
+M	source/inputCore.py
+M	source/installer.py
+M	source/keyboardHandler.py
+M	source/logHandler.py
+M	source/nvda.pyw
+M	source/nvda_slave.pyw
+M	source/scriptHandler.py
+M	source/setup.py
+M	source/utils/_crashHandler.py
+M	source/versionInfo.py
+M	source/winInputHook.py
+A	tests/unit/test_bew.py
+A	tests/unit/test_bewIntegration.py
+M	tests/unit/test_core.py
+M	tests/unit/test_installer.py
+A	tests/unit/test_magnifier/test_bewInversion.py
+M	uninstaller/uninst.nsi

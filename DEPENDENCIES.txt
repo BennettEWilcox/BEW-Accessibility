@@ -1,0 +1,187 @@
+BEW 2026-12-14. Locked inputs, including development dependencies.
+Unspecified license = pending artifact inspection. See RELEASE.md and copying.txt.
+
+uv.lock
+alabaster 1.0.0 {'registry': 'https://pypi.org/simple'}
+annotated-types 0.8.0 {'registry': 'https://pypi.org/simple'}
+attrs 26.1.0 {'registry': 'https://pypi.org/simple'}
+babel 2.18.0 {'registry': 'https://pypi.org/simple'}
+bleak 3.0.2 {'registry': 'https://pypi.org/simple'}
+boolean-py 5.0 {'registry': 'https://pypi.org/simple'}
+cachetools 7.2.6 {'registry': 'https://pypi.org/simple'}
+cattrs 26.2.1 {'registry': 'https://pypi.org/simple'}
+certifi 2026.10.23 {'registry': 'https://pypi.org/simple'}
+cffi 2.1.1 {'registry': 'https://pypi.org/simple'}
+charset-normalizer 3.5.2 {'registry': 'https://pypi.org/simple'}
+colorama 0.4.6 {'registry': 'https://pypi.org/simple'}
+comtypes 1.4.16 {'registry': 'https://pypi.org/simple'}
+configobj 5.1.0.dev0 {'git': 'https://github.com/DiffSK/configobj?rev=9c8a0a80c767bf8a3d6493ed01df6c351bddca42#9c8a0a80c767bf8a3d6493ed01df6c351bddca42'}
+configurator 3.2.0 {'registry': 'https://pypi.org/simple'}
+cryptography 50.0.2 {'registry': 'https://pypi.org/simple'}
+depgather 0.5.0 {'registry': 'https://pypi.org/simple'}
+detect-secrets 1.5.0 {'registry': 'https://pypi.org/simple'}
+docutils 0.22.4 {'registry': 'https://pypi.org/simple'}
+fast-diff-match-patch 2.1.0 {'registry': 'https://pypi.org/simple'}
+fuzzysearch 0.8.1 {'registry': 'https://pypi.org/simple'}
+idna 3.20 {'registry': 'https://pypi.org/simple'}
+imageio 2.38.1 {'registry': 'https://pypi.org/simple'}
+imagesize 2.0.1 {'registry': 'https://pypi.org/simple'}
+jinja2 3.1.6 {'registry': 'https://pypi.org/simple'}
+l2m4m 1.0.4 {'registry': 'https://pypi.org/simple'}
+latex2mathml 3.81.1 {'registry': 'https://pypi.org/simple'}
+license-expression 30.4.4 {'registry': 'https://pypi.org/simple'}
+licensecheck 2026.0.8 {'registry': 'https://pypi.org/simple'}
+loguru 0.7.3 {'registry': 'https://pypi.org/simple'}
+lxml 6.1.3 {'registry': 'https://pypi.org/simple'}
+markdown 3.11.2 {'registry': 'https://pypi.org/simple'}
+markdown-it-py 4.2.0 {'registry': 'https://pypi.org/simple'}
+markdown-link-attr-modifier 0.2.1 {'registry': 'https://pypi.org/simple'}
+markupsafe 3.0.4 {'registry': 'https://pypi.org/simple'}
+mdurl 0.1.2 {'registry': 'https://pypi.org/simple'}
+mdx-gh-links 0.4 {'registry': 'https://pypi.org/simple'}
+mdx-truly-sane-lists 1.3 {'registry': 'https://pypi.org/simple'}
+mouseinfo 0.1.3 {'registry': 'https://pypi.org/simple'}
+mss 10.2.0 {'registry': 'https://pypi.org/simple'}
+nh3 0.3.7 {'registry': 'https://pypi.org/simple'}
+nodeenv 1.11.0 {'registry': 'https://pypi.org/simple'}
+nodejs-wheel-binaries 24.19.0 {'registry': 'https://pypi.org/simple'}
+numpy 2.5.4 {'registry': 'https://pypi.org/simple'}
+nvda local {'editable': '.'}
+nvda-mathcat 20250714 {'editable': 'include/nvda-mathcat'}
+nvda-misc-deps 20250925 {'editable': 'miscDeps'}
+opencv-python 5.0.0.93 {'registry': 'https://pypi.org/simple'}
+packaging 26.3 {'registry': 'https://pypi.org/simple'}
+parameterized 0.9.0 {'registry': 'https://pypi.org/simple'}
+pefile 2024.8.26 {'registry': 'https://pypi.org/simple'}
+pillow 13.0.0 {'registry': 'https://pypi.org/simple'}
+platformdirs 4.13.5 {'registry': 'https://pypi.org/simple'}
+plumbum 2.0.2 {'registry': 'https://pypi.org/simple'}
+prek 0.4.14 {'registry': 'https://pypi.org/simple'}
+psutil 7.2.2 {'registry': 'https://pypi.org/simple'}
+py2exe 0.14.2.0 {'registry': 'https://pypi.org/simple'}
+pyautogui 0.9.54 {'registry': 'https://pypi.org/simple'}
+pycaw 20260927 {'registry': 'https://pypi.org/simple'}
+pycparser 3.12 {'registry': 'https://pypi.org/simple'}
+pydantic 2.14.1 {'registry': 'https://pypi.org/simple'}
+pydantic-core 2.50.1 {'registry': 'https://pypi.org/simple'}
+pygetwindow 0.0.9 {'registry': 'https://pypi.org/simple'}
+pygments 2.21.0 {'registry': 'https://pypi.org/simple'}
+pymdown-extensions 11.0.1 {'registry': 'https://pypi.org/simple'}
+pymsgbox 2.0.1 {'registry': 'https://pypi.org/simple'}
+pyperclip 1.11.0 {'registry': 'https://pypi.org/simple'}
+pyphen 0.18.1 {'registry': 'https://pypi.org/simple'}
+pyrect 0.2.0 {'registry': 'https://pypi.org/simple'}
+pyright 1.1.411 {'registry': 'https://pypi.org/simple'}
+pyscreeze 1.0.1 {'registry': 'https://pypi.org/simple'}
+pyserial 3.5 {'registry': 'https://pypi.org/simple'}
+pytweening 1.2.0 {'registry': 'https://pypi.org/simple'}
+pywin32 312 {'registry': 'https://pypi.org/simple'}
+pyyaml 6.0.3 {'registry': 'https://pypi.org/simple'}
+regex 2026.9.29 {'registry': 'https://pypi.org/simple'}
+requests 2.34.2 {'registry': 'https://pypi.org/simple'}
+requests-cache 1.3.3 {'registry': 'https://pypi.org/simple'}
+requirements-parser 0.13.1 {'registry': 'https://pypi.org/simple'}
+rich 15.0.0 {'registry': 'https://pypi.org/simple'}
+robotframework 7.5 {'registry': 'https://pypi.org/simple'}
+robotframework-screencaplibrary 1.6.0 {'registry': 'https://pypi.org/simple'}
+robotremoteserver 1.1.1 {'registry': 'https://pypi.org/simple'}
+roman-numerals 4.1.0 {'registry': 'https://pypi.org/simple'}
+rpyc 6.0.2 {'registry': 'https://pypi.org/simple'}
+ruff 0.16.3 {'registry': 'https://pypi.org/simple'}
+schedule 1.2.2 {'registry': 'https://pypi.org/simple'}
+scons 4.11.1 {'registry': 'https://pypi.org/simple'}
+setuptools 84.2.1 {'registry': 'https://pypi.org/simple'}
+snowballstemmer 3.1.1 {'registry': 'https://pypi.org/simple'}
+sphinx 9.2.0 {'registry': 'https://pypi.org/simple'}
+sphinx-rtd-theme 3.1.0 {'registry': 'https://pypi.org/simple'}
+sphinxcontrib-applehelp 2.0.0 {'registry': 'https://pypi.org/simple'}
+sphinxcontrib-devhelp 2.0.0 {'registry': 'https://pypi.org/simple'}
+sphinxcontrib-htmlhelp 2.1.0 {'registry': 'https://pypi.org/simple'}
+sphinxcontrib-jquery 4.1 {'registry': 'https://pypi.org/simple'}
+sphinxcontrib-jsmath 2.0.0 {'registry': 'https://pypi.org/simple'}
+sphinxcontrib-qthelp 2.0.0 {'registry': 'https://pypi.org/simple'}
+sphinxcontrib-serializinghtml 2.0.0 {'registry': 'https://pypi.org/simple'}
+tomli 2.5.0 {'registry': 'https://pypi.org/simple'}
+ty 0.0.73 {'registry': 'https://pypi.org/simple'}
+typing-extensions 4.16.0 {'registry': 'https://pypi.org/simple'}
+typing-inspection 0.4.4 {'registry': 'https://pypi.org/simple'}
+unittest-xml-reporting 4.0.0 {'registry': 'https://pypi.org/simple'}
+url-normalize 3.0.1 {'registry': 'https://pypi.org/simple'}
+urllib3 2.8.0 {'registry': 'https://pypi.org/simple'}
+uv 0.13.5 {'registry': 'https://pypi.org/simple'}
+win32-setctime 1.2.1 {'registry': 'https://pypi.org/simple'}
+winrt-runtime 4.0.3 {'registry': 'https://pypi.org/simple'}
+winrt-windows-devices-bluetooth 4!10.0.28000.2705 {'registry': 'https://pypi.org/simple'}
+winrt-windows-devices-bluetooth-advertisement 4!10.0.28000.2705 {'registry': 'https://pypi.org/simple'}
+winrt-windows-devices-bluetooth-genericattributeprofile 4!10.0.28000.2705 {'registry': 'https://pypi.org/simple'}
+winrt-windows-devices-enumeration 4!10.0.28000.2705 {'registry': 'https://pypi.org/simple'}
+winrt-windows-devices-radios 4!10.0.28000.2705 {'registry': 'https://pypi.org/simple'}
+winrt-windows-foundation 4!10.0.28000.2705 {'registry': 'https://pypi.org/simple'}
+winrt-windows-foundation-collections 4!10.0.28000.2705 {'registry': 'https://pypi.org/simple'}
+winrt-windows-storage-streams 4!10.0.28000.2705 {'registry': 'https://pypi.org/simple'}
+wxpython 4.3.2 {'registry': 'https://pypi.org/simple'}
+runtime-builders/synthDriverHost32/uv.lock
+cachetools 7.1.8 {'registry': 'https://pypi.org/simple'}
+comtypes 1.4.11 {'registry': 'https://pypi.org/simple'}
+configobj 5.0.9 {'registry': 'https://pypi.org/simple'}
+packaging 26.3 {'registry': 'https://pypi.org/simple'}
+pefile 2024.8.26 {'registry': 'https://pypi.org/simple'}
+plumbum 2.0.2 {'registry': 'https://pypi.org/simple'}
+py2exe 0.14.1.1 {'registry': 'https://pypi.org/simple'}
+pyserial 3.5 {'registry': 'https://pypi.org/simple'}
+pywin32 311 {'registry': 'https://pypi.org/simple'}
+rpyc 6.0.2 {'registry': 'https://pypi.org/simple'}
+setuptools 84.2.1 {'registry': 'https://pypi.org/simple'}
+synthdriverhost32-runtime-builder local {'editable': '.'}
+
+Gitlinks
+160000 commit 22faeb775256e4e8fa9ba2d650da1666489ceaaf	.vscode
+160000 commit b3602bef7d1f67521a61788a74fb5801a0e62cd3	include/cppjieba
+160000 commit 9764cebcb1a75940e68fa83d6730ffaf0f669401	include/detours
+160000 commit c6c19ba855410c788a0afbd9b517b9ae66f19986	include/espeak
+160000 commit c9ae003d9c85eb707716928de97e055f5b77189c	include/ia2
+160000 commit 0cc5c9d0da3506eec03300d5118fd1db1097d903	include/javaAccessBridge32
+160000 commit de59b54672b1e498a39ae3ca64cc24ec4af9667e	include/liblouis
+160000 commit f8571bbe74ff34e4f754e26855fc4a6b3340a9f5	include/nsis
+160000 commit 0ade4307bef579eab670c97c39ae23eedccf1e2a	include/nvda-cldr
+160000 commit 808cbe3e7dc407dba927e38e171c85a1348f2c8e	include/nvda-mathcat
+160000 commit b93885dcb70aae50c6f76b0fe4e0868f029a077e	include/sonic
+160000 commit 84b921a0c6646d2ddabaa94d918e165a1093daeb	include/w3c-aria-practices
+160000 commit 7cf41936c5b4ab79daf0d9437211380dc69fa958	include/wil
+160000 commit 554f7a757c8ea084ce1ebc175cef3fa07c294c5e	miscDeps
+
+
+
+NVDA includes various third-party dependencies, each with its own license terms.
+Python pip modules with acceptable licences are automatically limited by our build system to include only BSD, MIT, Python, LGPLV3+ and Apache.
+
+In addition to these dependencies, the following are also included in NVDA:
+
+* eSpeak: GPL-3
+* LibLouis: LGPL-3
+* BrlAPI: LGPL-3
+* IAccessible 2: Simplified BSD
+* Microsoft Detours: MIT
+* Python: PSF
+* NSIS: zlib/libpng
+* cppjieba: MIT
+
+Furthermore, NVDA also utilises some static/binary dependencies, details of which can be found at the following URL:
+
+<https://github.com/nvaccess/nvda-misc-deps/>
+only_licenses = ["BSD", "MIT", "Python", "LGPLV3+", "Apache"]
+ignore_packages = [
+	# Compatible licenses:
+	"certifi",  # Mozilla Public License 2.0
+	"Markdown",  # BSD-3-Clause, but not in PyPI correctly
+	"pycaw",  # MIT license, but not in PyPI
+	"wxPython",  # wxWindows Library License
+	"pyphen", # Mix of GPL compatible licenses
+	# GPLV3 license, but not in PyPI correctly
+	"markdown-link-attr-modifier",
+	"l2m4m",
+	# Apache, but not in PyPI correctly
+	"detect-secrets",
+	"fast-diff-match-patch",
+	"requests",
+]
